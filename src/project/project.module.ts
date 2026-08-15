@@ -68,6 +68,6 @@ import { ProjectScopeGuard } from './guard/ProjectScope.guard';
     InivitationController,
     FacilitatorController,
   ],
-  exports: [TaskService, UserTaskService, ProjectService, ProjectScopeGuard],
+  exports: [TypeOrmModule, TaskService, UserTaskService, ProjectService, ProjectScopeGuard],
 })
 export class ProjectModule {}
